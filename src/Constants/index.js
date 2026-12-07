@@ -317,7 +317,7 @@ const WORK_LOCATION = {
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://apple-psi-liard.vercel.app/",
+          href: "https://apple-gray-two.vercel.app/",
           position: "top-20 left-20",
         },
 
@@ -377,7 +377,7 @@ const WORK_LOCATION = {
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://3-d-portfolio-flame-seven.vercel.app/",
+          href: "https://3-d-portfolio-pied-three.vercel.app/",
           position: "top-10 right-20",
         },
 
