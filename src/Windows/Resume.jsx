@@ -8,15 +8,15 @@ const Resume = () => {
     <>
     <div id="window-header">
         <WindowControls target="resume"/>
-        <h2>Resume.pdf</h2>
+        <h2>Abdul_Mannan_Resume.pdf</h2>
 
-        <a href="file/resume.pdf" download className="cursor-pointer" title="Download resume">
+        <a href="/files/Abdul_Mannan_Resume.pdf" download className="cursor-pointer" title="Download resume">
         
         <Download className="icon" />
         </a>
     </div>
     <div className="">
-        <img src="https://pngmagic.com/webp_images/Plain-white-background-image.webp" className="object-cover" alt="" />
+        <img src="/images/Abdul_Mannan_Resume.jpg" className="w-full h-auto object-contain" alt="Abdul Mannan Resume" />
     </div>
 
     </>
